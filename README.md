@@ -1,128 +1,132 @@
 <table>
 <tr>
 <td width="40%">
-<img src="./images/julientromeur-town-473.gif" width="100%"/>
+<img src="./images/julientromeur-town-473.gif" alt="Animated town illustration" width="100%"/>
 </td>
 <td>
-<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
-<h1>I'm Sunny</h1>
-<h3>Sr. Data Scientist | AI Engineer</h3>
-<ul>
-  <li>An AI researcher with an artistic touch 🎨</li>
-  <li>~7 years building production-ready AI</li>
-  <li>M.Tech (Embedded Systems), MNIT Jaipur</li>
-  <li>🏢 Currently @ <strong>Enterprise Minds</strong></li>
-  <li>Technical Lead · Mentored 8+ engineers · Domains: Healthcare · Finance · Security · Compliance</li>
-</ul>
+<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" alt="" width="30"/> Hi, I'm Sunny</h1>
+<p><strong>Lead AI Engineer @ Enterprise Minds</strong> · Client: T-Systems · Jaipur, India</p>
+<p>I build agentic AI, RAG and real-time computer vision systems, and I get them running reliably in production. 7+ years in AI across healthcare, finance, security and compliance, with an M.Tech in Embedded Systems from MNIT Jaipur. I have led a team of 15+ data scientists, and I mentor engineers moving into AI.</p>
+<p>
+<a href="https://www.linkedin.com/in/c17hawke"><img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn" title="LinkedIn" width="32" height="32"/></a>&nbsp;
+<a href="https://www.youtube.com/c17hawke"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" title="YouTube" width="32" height="32"/></a>&nbsp;
+<a href="https://medium.com/@c17hawke"><img src="https://cdn.simpleicons.org/medium/8B949E" alt="Medium" title="Medium" width="32" height="32"/></a>&nbsp;
+<a href="https://www.x.com/c17hawke"><img src="https://cdn.simpleicons.org/x/8B949E" alt="X" title="X" width="32" height="32"/></a>&nbsp;
+<a href="https://www.pexels.com/@c17hawke"><img src="https://cdn.simpleicons.org/pexels/05A081" alt="Pexels" title="Pexels" width="32" height="32"/></a>&nbsp;
+</p>
 </td>
 </tr>
 </table>
 
-### I'm a passionate technologist with a focus on:
-- **Computer Vision** 🖼️: Exploring innovative ways to interpret and analyze visual data.
-- **Natural Language Processing** 🗣️: Developing systems that understand and generate human language.
-- **Generative AI & Agentic Workflows** 🧠: Multi-agent systems (LangGraph, CrewAI), RAG pipelines, LLM fine-tuning, and MCP.
-- **Robotics** 🤖🔧: Merging software and hardware to build intelligent machines.
-- **MLOps** ⚙️📈: Applying DevOps principles to machine learning to streamline model development and deployment.
-- **Cloud AI (AWS · Azure · GCP)** ☁️: Production deployments of scalable AI solutions across all major cloud platforms.
-- **Data Engineering** 🔧: Real-time pipelines with Apache Kafka, Flink, and Druid.
+## Selected work
 
-### Follow me on YouTube (click on the following logo): 
-<a href="https://www.youtube.com/c17hawke">
-  <img width=20% src="./images/yt-logo.png"></img>
-</a>
+Client code is private, so here is what each system does.
 
+- **Production-grade agent platform** (current): Leading the move of a multi-agent finance application to production quality. Self-hosted Langfuse for tracing and prompt management, a LiteLLM AI gateway with guardrails, MCP tools and agent-to-agent (A2A) communication, all in a modular codebase. `LangGraph` `LiteLLM` `Langfuse` `MCP` `A2A`
+- **Enterprise RAG agents:** Multi-agent knowledge search across SharePoint and Coveo, with short- and long-term memory, reranking and scheduled evaluations. `Vertex AI` `Google ADK` `MCP`
+- **Video analytics server:** 11+ use cases, including PPE, intrusion and fire detection, at 98%+ accuracy and sub-second latency. Cut compute by 75%. `YOLO11` `gRPC` `PyTorch` `CUDA`
+- **Compliance report generation:** A production RAG pipeline that drafts suspicious activity reports and cut processing time by 40–70%. `Azure OpenAI` `LangChain` `Cosmos DB` `MLflow`
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-<a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-<a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="fastapi" width="40" height="40"/></a>
-<a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-<a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
-<a href="https://www.langchain.com/" target="_blank"><img src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="langchain" width="40" height="40"/></a>
-<a href="https://aws.amazon.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a>
-<a href="https://azure.microsoft.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/></a>
-<a href="https://cloud.google.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/></a>
-<a href="https://kafka.apache.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/></a>
-<a href="https://mlflow.org/" target="_blank"><img src="https://cdn.simpleicons.org/mlflow/0194E2" alt="mlflow" width="40" height="40"/></a>
-<a href="https://dvc.org/" target="_blank"><img src="https://cdn.simpleicons.org/dvc/945DD6" alt="dvc" width="40" height="40"/></a>
-<a href="https://min.io/" target="_blank"><img src="https://cdn.simpleicons.org/minio/C72E49" alt="minio" width="40" height="40"/></a>
-<a href="https://github.com/features/actions" target="_blank"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="github-actions" width="40" height="40"/></a>
-<a href="https://streamlit.io/" target="_blank"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="streamlit" width="40" height="40"/></a>
-<a href="https://pytorch.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/></a>
-<a href="https://www.tensorflow.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/></a>
-<a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/></a>
-<a href="https://opencv.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/></a>
-<a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
-<a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>
-<a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
-<a href="https://postman.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/></a>
-<a href="https://www.arduino.cc/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/></a>
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/></a>
-<a href="https://getbootstrap.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>
-<a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
-<a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
-<a href="https://www.langchain.com/langgraph" target="_blank"><img src="https://cdn.simpleicons.org/langgraph/1C3C3C" alt="langgraph" width="40" height="40"/></a>
-<a href="https://openai.com/" target="_blank"><img src="https://cdn.brandfetch.io/idR3duQxYl/theme/dark/logo.svg?c=1bxid64Mup7aczewSAYMX&t=1741166761458" alt="openai" width="40" height="40"/></a>
-<a href="https://chatgpt.com/" target="_blank"><img src="https://cdn.brandfetch.io/id2UDPob7G/theme/dark/logo.svg?c=1bxid64Mup7aczewSAYMX&t=1754282172596" alt="chatgpt" width="40" height="40"/></a>
-<a href="https://groq.com/" target="_blank"><img src="https://cdn.brandfetch.io/idxygbEPCQ/theme/dark/logo.svg?c=1bxid64Mup7aczewSAYMX&t=1667583814625" alt="groq" width="40" height="40"/></a>
-<a href="https://gemini.google.com/" target="_blank"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="googlegemini" width="40" height="40"/></a>
-<a href="https://milvus.io/" target="_blank"><img src="https://cdn.simpleicons.org/milvus/00A1EA" alt="milvus" width="40" height="40"/></a>
-<a href="https://github.com/" target="_blank"><img src="https://cdn.simpleicons.org/github/181717" alt="github" width="40" height="40"/></a>
-<a href="https://gitlab.com/" target="_blank"><img src="https://cdn.simpleicons.org/gitlab/FC6D26" alt="gitlab" width="40" height="40"/></a>
-<a href="https://jupyter.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/></a>
-<a href="https://pypi.org/" target="_blank"><img src="https://cdn.simpleicons.org/pypi/3775A9" alt="pypi" width="40" height="40"/></a>
-<a href="https://pytest.org/" target="_blank"><img src="https://cdn.simpleicons.org/pytest/0A9EDC" alt="pytest" width="40" height="40"/></a>
-<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank"><img src="https://cdn.simpleicons.org/materialformkdocs/526CFE" alt="mkdocs-material" width="40" height="40"/></a>
-<a href="https://www.anthropic.com/" target="_blank"><img src="https://cdn.simpleicons.org/anthropic/191919" alt="anthropic" width="40" height="40"/></a>
-<a href="https://github.com/features/copilot" target="_blank"><img src="https://cdn.simpleicons.org/githubcopilot/000000" alt="github-copilot" width="40" height="40"/></a>
-<a href="https://github.com/astral-sh/uv" target="_blank"><img src="https://cdn.simpleicons.org/uv/DE5FE9" alt="uv" width="40" height="40"/></a>
-</p>
+## Code you can run
 
-###  Featured Projects
+- [**e2e-agent-with-infra**](https://github.com/c17hawke/e2e-agent-with-infra): An orchestrator with RAG and web-search agents, built on LangGraph and pgvector
+- [**AWS-doc-intel-agent**](https://github.com/c17hawke/AWS-doc-intel-agent): A chatbot for AWS documentation, with an API, UI and Docker setup ([demo video](https://youtu.be/jctjj5bMSoI))
+- [**MCP-simplified-demo**](https://github.com/c17hawke/MCP-simplified-demo): A FastMCP server for market research, with Python clients
+- [**FastAPI-for-AI**](https://github.com/c17hawke/FastAPI-for-AI): Code for my YouTube playlist on serving AI apps
 
-| Project | Tech Stack | Highlights |
-|---|---|---|
-| **Internal RAG Agent System** | Vertex AI, Google ADK, MCP, Memory Bank | Multi-agent RAG with dual memory (short/long-term), SharePoint & Coveo integration |
-| **Video Analytics AI Server** | YOLO11, gRPC, PyTorch, OpenCV, CUDA | 11+ CV use cases · 98%+ accuracy · sub-second latency · bidirectional gRPC streaming |
-| **KINECTIFY — GenAI Reporting** | Azure AI Studio, LangChain, RAG, CosmosDB, MLFlow | LLM evaluation pipeline for financial compliance (GPT-4o, Llama-2, FLAN-T5) |
-| **MSIL — Number Plate Detection** | YOLO11, SageMaker, FastAPI, AWS | 3000–4000 req/min · auto-scaling endpoint · real-time vehicle classification · Jan 2025–Present |
-| **VCOACH — Pharma Sales Training** | FastAPI, Azure OpenAI GPT-4o, LangChain | Multilingual AI doctor personas · compliance monitoring · certification pipeline · May–Jun 2025 |
-| **SIFTSALES — Sales Analytics Bot** | LangGraph, Azure OpenAI, FastAPI, Plotly | NL-to-SQL multi-agent chatbot · interactive visualizations · Aug 2024–Mar 2025 |
+## Languages and tools
 
-### 🎙️ Community Lectures
+<table>
+<tr>
+<td><strong>Agents and RAG</strong></td>
+<td>
+<a href="https://www.langchain.com/langgraph"><img src="https://cdn.simpleicons.org/langgraph/4A9EDB" alt="LangGraph" title="LangGraph" width="36" height="36"/></a>
+<a href="https://www.langchain.com/"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/langchain-color.svg" alt="LangChain" title="LangChain" width="36" height="36"/></a>
+<a href="https://www.crewai.com/"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/crewai-color.svg" alt="CrewAI" title="CrewAI" width="36" height="36"/></a>
+<a href="https://modelcontextprotocol.io/"><img src="https://cdn.simpleicons.org/modelcontextprotocol/8B949E" alt="Model Context Protocol" title="Model Context Protocol" width="36" height="36"/></a>
+<a href="https://milvus.io/"><img src="https://cdn.simpleicons.org/milvus/00A1EA" alt="Milvus" title="Milvus" width="36" height="36"/></a>
+<br/><sub>LangGraph, LangChain, CrewAI, Google ADK, MCP, A2A, Milvus, pgvector</sub>
+</td>
+</tr>
+<tr>
+<td><strong>Models</strong></td>
+<td>
+<a href="https://openai.com/"><img src="https://github.com/openai.png?size=80" alt="OpenAI" title="OpenAI" width="36" height="36"/></a>
+<a href="https://www.anthropic.com/"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg" alt="Anthropic Claude" title="Anthropic Claude" width="36" height="36"/></a>
+<a href="https://gemini.google.com/"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="Gemini" title="Gemini" width="36" height="36"/></a>
+<a href="https://groq.com/"><img src="https://github.com/groq.png?size=80" alt="Groq" title="Groq" width="36" height="36"/></a>
+<br/><sub>OpenAI, Claude, Gemini, Groq</sub>
+</td>
+</tr>
+<tr>
+<td><strong>LLMOps and MLOps</strong></td>
+<td>
+<a href="https://www.litellm.ai/"><img src="https://github.com/BerriAI.png?size=80" alt="LiteLLM" title="LiteLLM" width="36" height="36"/></a>
+<a href="https://langfuse.com/"><img src="https://unpkg.com/@lobehub/icons-static-svg@1.107.0/icons/langfuse-color.svg" alt="Langfuse" title="Langfuse" width="36" height="36"/></a>
+<a href="https://www.langchain.com/langsmith"><img src="./images/langsmith.svg" alt="LangSmith" title="LangSmith" width="36" height="36"/></a>
+<a href="https://phoenix.arize.com/"><img src="https://github.com/Arize-ai.png?size=80" alt="Arize Phoenix" title="Arize Phoenix" width="36" height="36"/></a>
+<a href="https://mlflow.org/"><img src="https://cdn.simpleicons.org/mlflow/0194E2" alt="MLflow" title="MLflow" width="36" height="36"/></a>
+<a href="https://dvc.org/"><img src="https://cdn.simpleicons.org/dvc/945DD6" alt="DVC" title="DVC" width="36" height="36"/></a>
+<br/><sub>LiteLLM (AI gateway, guardrails), Langfuse (tracing, prompt management), LangSmith, Arize Phoenix, RAGAS, MLflow, DVC</sub>
+</td>
+</tr>
+<tr>
+<td><strong>Vision and ML</strong></td>
+<td>
+<a href="https://pytorch.org/"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" title="PyTorch" width="36" height="36"/></a>
+<a href="https://www.tensorflow.org"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" title="TensorFlow" width="36" height="36"/></a>
+<a href="https://scikit-learn.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit-learn" title="scikit-learn" width="36" height="36"/></a>
+<a href="https://opencv.org/"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" title="OpenCV" width="36" height="36"/></a>
+<br/><sub>PyTorch, TensorFlow, scikit-learn, OpenCV, YOLO, Transformers</sub>
+</td>
+</tr>
+<tr>
+<td><strong>Backend and data</strong></td>
+<td>
+<a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36"/></a>
+<a href="https://fastapi.tiangolo.com/"><img src="https://cdn.simpleicons.org/fastapi/009688" alt="FastAPI" title="FastAPI" width="36" height="36"/></a>
+<a href="https://streamlit.io/"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" title="Streamlit" width="36" height="36"/></a>
+<a href="https://kafka.apache.org/"><img src="https://cdn.simpleicons.org/apachekafka/8B949E" alt="Apache Kafka" title="Apache Kafka" width="36" height="36"/></a>
+<a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="36" height="36"/></a>
+<a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="36" height="36"/></a>
+<a href="https://min.io/"><img src="https://cdn.simpleicons.org/minio/C72E49" alt="MinIO" title="MinIO" width="36" height="36"/></a>
+<br/><sub>Python, FastAPI, gRPC, Streamlit, Kafka, MongoDB, MySQL, MinIO</sub>
+</td>
+</tr>
+<tr>
+<td><strong>Cloud</strong></td>
+<td>
+<a href="https://aws.amazon.com/"><img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" title="AWS" width="36" height="36"/></a>
+<a href="https://azure.microsoft.com/"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" title="Azure" width="36" height="36"/></a>
+<a href="https://cloud.google.com/"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36"/></a>
+<br/><sub>AWS (Bedrock), Azure (OpenAI, AI Search), GCP (Vertex AI)</sub>
+</td>
+</tr>
+<tr>
+<td><strong>Everyday tools</strong></td>
+<td>
+<a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36"/></a>
+<a href="https://git-scm.com/"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" title="Git" width="36" height="36"/></a>
+<a href="https://github.com/"><img src="https://cdn.simpleicons.org/github/8B949E" alt="GitHub" title="GitHub" width="36" height="36"/></a>
+<a href="https://github.com/features/actions"><img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" title="GitHub Actions" width="36" height="36"/></a>
+<a href="https://gitlab.com/"><img src="https://cdn.simpleicons.org/gitlab/FC6D26" alt="GitLab" title="GitLab" width="36" height="36"/></a>
+<a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="36" height="36"/></a>
+<a href="https://www.gnu.org/software/bash/"><img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="Bash" title="Bash" width="36" height="36"/></a>
+<a href="https://github.com/astral-sh/uv"><img src="https://cdn.simpleicons.org/uv/DE5FE9" alt="uv" title="uv" width="36" height="36"/></a>
+<a href="https://pytest.org/"><img src="https://cdn.simpleicons.org/pytest/0A9EDC" alt="pytest" title="pytest" width="36" height="36"/></a>
+<a href="https://pypi.org/"><img src="https://cdn.simpleicons.org/pypi/3775A9" alt="PyPI" title="PyPI" width="36" height="36"/></a>
+<a href="https://jupyter.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="36" height="36"/></a>
+<a href="https://squidfunk.github.io/mkdocs-material/"><img src="https://cdn.simpleicons.org/materialformkdocs/526CFE" alt="Material for MkDocs" title="Material for MkDocs" width="36" height="36"/></a>
+<a href="https://github.com/features/copilot"><img src="https://cdn.simpleicons.org/githubcopilot/8B949E" alt="GitHub Copilot" title="GitHub Copilot" width="36" height="36"/></a>
+<a href="https://postman.com"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" title="Postman" width="36" height="36"/></a>
+<a href="https://www.arduino.cc/"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" title="Arduino" width="36" height="36"/></a>
+<br/><sub>Docker, Git, GitHub Actions, GitLab, Linux, Bash, uv, pytest, PyPI, Jupyter, Material for MkDocs, Copilot, Postman, Arduino</sub>
+</td>
+</tr>
+</table>
 
-| Title | Platform | Date |
-|---|---|---|
-| [FastAPI for AI Application](https://www.youtube.com/c17hawke) | YouTube Playlist | Sep 2024 |
-| [How to create well-tested Python packages](https://www.youtube.com/c17hawke) | YouTube Playlist | Sep 2022 |
-| [Beautiful Documentation with Material for MkDocs](https://www.youtube.com/c17hawke) | YouTube Video | Jun 2022 |
-| [MLOps Community Event](https://www.youtube.com/c17hawke) | YouTube Playlist | Apr 2021 |
+## Teaching
 
-### In addition to my technical pursuits, I enjoy:
-- **Photography** 📸: Capturing moments and telling stories through images.
-- **Calligraphy** ✍️: Crafting beautiful lettering and enhancing my artistic skills.
-- **Sketching** 🎨: Bringing ideas to life through drawing.
+I teach AI engineering on [YouTube](https://www.youtube.com/c17hawke): [FastAPI for AI](https://youtube.com/playlist?list=PLrdaCCBhU_hnpaY3nSHryfbJVzRD4OlpK), [well-tested Python packages](https://youtube.com/playlist?list=PLrdaCCBhU_hlLUujFA5KUjb3yathXilut), documentation with MkDocs, and MLOps. I have also run corporate training for teams at Dell, HP and Accenture.
 
-#### You can also find me on- 
-
-<p align="left">
-<a href="https://www.linkedin.com/in/c17hawke" target="_blank"><img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="linkedin" width="30" height="30"/></a>
-<a href="https://www.x.com/c17hawke" target="_blank"><img src="https://img.icons8.com/fluent/48/000000/twitter.png" alt="x" width="30" height="30"/></a>
-<a href="https://www.youtube.com/c17hawke" target="_blank"><img src="https://www.vectorlogo.zone/logos/youtube/youtube-tile.svg" alt="youtube" width="30" height="30"/></a>
-<a href="https://medium.com/@c17hawke" target="_blank"><img src="https://img.icons8.com/color/48/000000/medium-logo.png" alt="medium" width="30" height="30"/></a>
-<a href="https://www.pexels.com/@c17hawke" target="_blank"><img src="http://images.pexels.com/lib/api/pexels.png" alt="pexels" width="80" height="30"/></a>
-</p>
-
-<hr>
-
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=c17hawke&label=Profile%20views&color=0e75b6&style=flat" alt="c17hawke" /> </p>
-
-<div align="center">
-  <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=c17hawke&theme=apprentice"/>
-  <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=c17hawke&theme=apprentice"/>
-  <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=c17hawke&theme=apprentice"/>
-  <img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=c17hawke&theme=apprentice&utcOffset=5.5"/>
-  <img height="158em" src="https://nirzak-streak-stats.vercel.app?user=c17hawke&theme=apprentice"/>
-</div>
+Away from work: photography ([Pexels](https://www.pexels.com/@c17hawke)), calligraphy and sketching.

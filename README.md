@@ -127,6 +127,65 @@ Client code is private, so here is what each system does.
 
 ## Teaching
 
-I teach AI engineering on [YouTube](https://www.youtube.com/c17hawke): [FastAPI for AI](https://youtube.com/playlist?list=PLrdaCCBhU_hnpaY3nSHryfbJVzRD4OlpK), [well-tested Python packages](https://youtube.com/playlist?list=PLrdaCCBhU_hlLUujFA5KUjb3yathXilut), documentation with MkDocs, and MLOps. I have also run corporate training for teams at Dell, HP and Accenture.
+I teach AI engineering through videos, articles and live training.
 
-Away from work: photography ([Pexels](https://www.pexels.com/@c17hawke)), calligraphy and sketching.
+<p>
+<a href="https://www.youtube.com/c17hawke"><img src="https://img.shields.io/badge/YouTube-149K%2B_views-FF0000?logo=youtube&logoColor=white" alt="YouTube: 149K+ views"/></a>
+<a href="https://www.linkedin.com/in/c17hawke"><img src="https://img.shields.io/badge/LinkedIn-14K_followers-0A66C2" alt="LinkedIn: 14K followers"/></a>
+<a href="https://medium.com/@c17hawke"><img src="https://img.shields.io/badge/Medium-Articles-12100E?logo=medium&logoColor=white" alt="Medium articles"/></a>
+<a href="https://topmate.io/c17hawke"><img src="https://img.shields.io/badge/Topmate-Book_a_1:1_session-E44332" alt="Topmate: book a 1:1 session"/></a>
+</p>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://www.youtube.com/watch?v=G0I-B-sONRM"><img src="https://i.ytimg.com/vi/G0I-B-sONRM/mqdefault.jpg" alt="Video: Visualize your pipeline in JupyterLab" width="100%"/></a>
+<br/><strong>Visual pipelines in JupyterLab</strong><br/><sub>51K views</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://www.youtube.com/watch?v=OOxL-r1L334"><img src="https://i.ytimg.com/vi/OOxL-r1L334/mqdefault.jpg" alt="Video: Material for MkDocs crash course" width="100%"/></a>
+<br/><strong>Material for MkDocs crash course</strong><br/><sub>12K views</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://www.youtube.com/watch?v=bVM-QujJ0AI"><img src="https://i.ytimg.com/vi/bVM-QujJ0AI/mqdefault.jpg" alt="Video: AI development setup on Windows" width="100%"/></a>
+<br/><strong>AI development setup on Windows</strong><br/><sub>12K views</sub>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td><strong>Video series</strong></td>
+<td>
+<img src="https://cdn.simpleicons.org/fastapi/009688" alt="" width="18" height="18"/> <a href="https://youtube.com/playlist?list=PLrdaCCBhU_hnpaY3nSHryfbJVzRD4OlpK">FastAPI for AI applications</a><br/>
+<img src="https://cdn.simpleicons.org/pytest/0A9EDC" alt="" width="18" height="18"/> <a href="https://youtube.com/playlist?list=PLrdaCCBhU_hlLUujFA5KUjb3yathXilut">Well-tested Python packages</a><br/>
+<img src="https://cdn.simpleicons.org/python/3776AB" alt="" width="18" height="18"/> <a href="https://youtube.com/playlist?list=PLrdaCCBhU_hnxIzB7EJlY-pfYOMGRycAK">Python for beginners</a><br/>
+<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="" width="18" height="18"/> <a href="https://youtube.com/playlist?list=PLrdaCCBhU_hkEPpzhs5XtaUscJMB5h0cS">Image generation app with DALL-E and Streamlit</a>
+</td>
+</tr>
+<tr>
+<td><strong>Live sessions</strong></td>
+<td>
+<img src="https://cdn.simpleicons.org/mlflow/0194E2" alt="" width="18" height="18"/> <a href="https://youtube.com/playlist?list=PLrdaCCBhU_hl3tjjEHIXXYL1kqN2v-9WN">End-to-end MLOps</a>, taught live on Krish Naik's channel (80K+ views)
+</td>
+</tr>
+<tr>
+<td><strong>Articles</strong></td>
+<td>
+<img src="https://cdn.simpleicons.org/medium/8B949E" alt="" width="18" height="18"/> <a href="https://medium.com/@c17hawke/physical-ai-robots-reality-and-the-beautiful-mess-of-learning-to-move-b6e36549789a">Physical AI: robots, reality and learning to move</a><br/>
+<img src="https://cdn.simpleicons.org/medium/8B949E" alt="" width="18" height="18"/> <a href="https://medium.com/@c17hawke/introduction-to-autoencoders-theory-and-implementation-72fed7cf2f70">Introduction to autoencoders</a>
+</td>
+</tr>
+<tr>
+<td><strong>Corporate training</strong></td>
+<td>
+<img src="https://cdn.simpleicons.org/dell/007DB8" alt="" width="18" height="18"/> Dell &nbsp;
+<img src="https://cdn.simpleicons.org/hp/0096D6" alt="" width="18" height="18"/> HP &nbsp;
+<img src="https://cdn.simpleicons.org/accenture/A100FF" alt="" width="18" height="18"/> Accenture
+</td>
+</tr>
+</table>
+
+## Away from work
+
+<img src="https://cdn.simpleicons.org/pexels/05A081" alt="" width="18" height="18"/> Photography on [Pexels](https://www.pexels.com/@c17hawke) &nbsp;·&nbsp; ✒️ Calligraphy &nbsp;·&nbsp; ✏️ Sketching
